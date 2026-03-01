@@ -1,0 +1,72 @@
+@use "config"
+
+
+body
+  font-family: "Segoe UI", sans-serif
+  background-color: var(--bg-dark)
+  min-height: 100vh
+  padding: 0
+  margin: 0
+
+
+header
+  position: fixed
+  top: 0
+  left: 0
+  right: 0
+  padding-block: 1rem
+  padding-inline: 2rem
+
+
+  &:has(.menu-mobile-toggle:checked)
+    .page-nav
+      display: flex
+      flex-direction: column
+      align-items: center
+      justify-content: center
+      position: fixed
+      inset: 0
+      background-color: color-mix(in srgb, var(--bg), transparent 20%)
+      gap: 2.5rem
+
+      & a
+        font-size: 2.5rem
+        text-decoration: none
+        color: var(--text-muted)
+
+.page-title
+  font-size: 1.5rem
+  background: var(--text-gradient)
+  background-clip: text
+  -webkit-background-clip: text
+  color: transparent
+
+header
+  display: flex
+  align-items: center
+  justify-content: space-between
+
+.menu-mobile
+  &-button
+    z-index: 10
+    position: relative
+    width: 1.5rem
+    height: 1.5rem
+    display: flex
+
+    & svg
+      z-index: 10
+      color: var(--primary)
+      height: 100%
+      width: 100%
+
+  &-toggle
+    position: absolute
+    inset: 0
+    opacity: 0
+    z-index: 12
+    margin: 0
+
+
+.page-nav
+  display: none
