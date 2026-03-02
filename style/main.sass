@@ -18,6 +18,13 @@ h1, h2, h3, h4, h5, h6, p, blockquote, pre
   padding: 0
   margin: 0
 
+section, footer, header
+  max-width: 1300px
+  margin: auto
+
+
+
+
 body
   font-family: "Segoe UI", sans-serif
   background-color: var(--bg-dark)
@@ -44,6 +51,9 @@ section
 
 header
   position: fixed
+  background: var(--bg-dark)
+  border-bottom-left-radius: 1rem
+  border-bottom-right-radius: 1rem
   top: 0
   left: 0
   right: 0
@@ -185,4 +195,24 @@ footer
     color: var(--bg)
     font-weight: 700
 
+@media (min-width: 768px)
+  .page-nav
+    display: flex
+    flex-direction: row
+    position: relative
+    gap: 4rem
+    & a
+      color: var(--primary)
+      text-decoration: none
+      font-size: 1.25rem
+      border-bottom: 1px solid transparent
 
+      &:hover
+        border-color: var(--secondary)
+
+  .menu-mobile-button
+    display: none
+
+
+  .title
+    margin-bottom: 1rem

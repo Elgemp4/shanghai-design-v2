@@ -31,6 +31,9 @@
     gap: 2rem
     flex-direction: column
 
+  &-photo
+    max-width: 400px
+
 .value
   &-list
     margin-top: 3rem
@@ -59,3 +62,16 @@
 
   &-title
     margin-bottom: .75rem
+
+
+@media (min-width: 768px)
+  .team-container
+    display: flex
+    flex-direction: row
+    align-items: center
+    justify-content: space-evenly
+    flex-wrap: wrap
+
+  .team-member
+    max-width: 400px
+    min-height: 700px
